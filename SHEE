@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>She - Handmade & Junk Jewellery</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #fff4f8;
+            text-align: center;
+        }
+        header {
+            background-color: #c94f7c;
+            color: white;
+            padding: 30px;
+        }
+        h1 {
+            margin: 0;
+            font-size: 38px;
+        }
+        section {
+            padding: 40px 20px;
+        }
+        .btn {
+            display: inline-block;
+            padding: 12px 25px;
+            margin-top: 15px;
+            background-color: #c94f7c;
+            color: white;
+            text-decoration: none;
+            border-radius: 30px;
+            font-weight: bold;
+        }
+        footer {
+            background-color: #333;
+            color: white;
+            padding: 15px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>She</h1>
+    <p>Handmade & Trendy Junk Jewellery</p>
+</header>
+
+<section>
+    <h2>About Us</h2>
+    <p>Welcome to She! We create beautiful handmade and junk jewellery designed to make you feel unique, stylish, and confident.</p>
+</section>
+
+<section>
+    <h2>Our Collection</h2>
+    <p>• Handmade Earrings<br>
+       • Stylish Necklaces<br>
+       • Trendy Junk Jewellery<br>
+       • Custom Designs</p>
+</section>
+
+<section>
+    <h2>Contact Us</h2>
+    <p>Call or WhatsApp: 8927189253</p>
+    <a class="btn" href="tel:8927189253">Call Now</a><br>
+    <a class="btn" href="https://wa.me/918927189253">WhatsApp Us</a>
+</section>
+
+<footer>
+    <p>© 2026 She. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
